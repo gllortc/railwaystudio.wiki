@@ -13,3 +13,9 @@
     * `\themes\OTC.Theme.SpDrS60.SVG`: Official RailwayStudio switchboards representation theme (used by `OTC.UI`)
 * Systems
     * `\systems\OTC.System.XpressNet`: Implementation of the **Lenz XpressNet** digital systems
+
+## Dependences
+
+* [SVG 2.0.3](https://www.nuget.org/packages/svg)
+* [XpressNetLib 0.1.4195.39796](http://xpressnetlib.brozek.org)
+* [System.Data.SQLite 1.0.106.0](https://www.nuget.org/packages/System.Data.SQLite/)
