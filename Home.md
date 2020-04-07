@@ -1,5 +1,3 @@
-![](docs/Images/railwaystudio.png)
-
 # Project structure
 
 * Applications
