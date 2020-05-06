@@ -18,6 +18,6 @@
 
 ## Dependences
 
-* Microsoft .NET Framework 4.5
-* [SVG 2.0.3](https://www.nuget.org/packages/svg)
-* [System.Data.SQLite 1.0.106.0](https://www.nuget.org/packages/System.Data.SQLite/)
+* Microsoft .NET Framework 4.5.2
+* [SVG 2.4.3](https://www.nuget.org/packages/svg)
+* [System.Data.SQLite 1.0.112.0](https://www.nuget.org/packages/System.Data.SQLite/)
